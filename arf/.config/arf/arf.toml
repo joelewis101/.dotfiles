@@ -47,3 +47,7 @@ operator = "Yellow"
 
 [colors.prompt]
 main = "LightGreen"
+
+[experimental.prompt_spinner]
+frames = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏"  # Braille dots
+color = "Cyan"              # Spinner color (default: Cyan)
