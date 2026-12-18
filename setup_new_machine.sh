@@ -57,7 +57,8 @@ brew install borders
 
 # R
 brew install R
-# install radian via miniconda 
+brew install arf 
+# nicer console than radian
 brew install --cask quarto
 brew install pandoc
 

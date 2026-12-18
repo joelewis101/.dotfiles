@@ -3,7 +3,8 @@ eval "$(starship init zsh)"
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 
-alias r="radian"
+alias r="arf"
+export ARF_CONFIG=/Users/joseph.lewis/.config/arf/arf.toml
 alias mux="tmuxinator"
 export EDITOR=nvim
 # man pages with nvim

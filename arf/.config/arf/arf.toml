@@ -1,0 +1,49 @@
+[startup]
+r_source = "auto"       # "auto", "rig", or { path = "/path/to/R" }
+show_banner = true
+
+# Initial reprex mode: "off", "on", or "format"
+reprex = "off"
+
+[editor]
+mode = "vi"          # "emacs" or "vi"
+auto_match = true       # Auto-close brackets and quotes
+auto_suggestions = "all" # "none", "all", or "cwd"
+
+# Keyboard shortcuts (crokey format)
+[editor.key_map]
+alt-hyphen = " <- "
+alt-p = " |> "          # Use "ctrl-shift-m" for RStudio-style
+
+[prompt]
+format = "{status}R {version}> "
+continuation = "+  "
+shell_format = "[{shell}] $ "
+mode_indicator = "prefix"   # "prefix", "suffix", or "none"
+
+# Command status indicator
+[prompt.status]
+symbol = { error = "✗ " }   # success = "" (empty) by default
+override_prompt_color = false
+
+# R runtime configuration
+[r]
+auto_width = true       # Sync options(width) with terminal size
+
+# Reprex static configuration
+[reprex]
+comment = "#> "
+# Formatter for format mode: "auto", "air" (>= 0.9.0), or "arity" (>= 0.18.0)
+# "auto" prefers Air, then Arity.
+formatter = "auto"
+
+# Syntax highlighting colors
+[colors.r]
+keyword = "LightBlue"
+string = "Green"
+comment = "DarkGray"
+number = "LightMagenta"
+operator = "Yellow"
+
+[colors.prompt]
+main = "LightGreen"
