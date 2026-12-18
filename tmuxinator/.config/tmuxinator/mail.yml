@@ -48,7 +48,7 @@ windows:
   - davmail:
       root: ~/tmp
       panes:
-      -  ~/executables/davmail-6.8.1-4210/davmail ~/.dotfiles_private/davmail/.davmail.properties_lstm_modernauth
+      -  ~/executables/davmail-7.2.0-4610/davmail ~/.dotfiles_private/davmail/.davmail.properties_lstm_graph
   - neomutt: 
     - cd ~/ ; neomutt
   - msmptq_log:
