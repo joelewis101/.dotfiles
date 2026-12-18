@@ -1023,6 +1023,10 @@ do
 	vim.g.slime_target = "tmux"
 	vim.g.slime_bracketed_paste = 1
 	vim.g.slime_default_config = { socket_name = "default", target_pane = ".1" }
+  vim.g.slime_preserve_curpos = 0
+
+	-- vim.keymap.set({ "n" }, "<c-c><c-c>", "<Plug>SlimeParagraphSend']j", {remap = true,  desc = "Send paragraph to REPL with slime" })
+
 
 	-- file navigation
 	vim.pack.add({ gh("stevearc/oil.nvim") })

@@ -116,7 +116,7 @@ wk.add(
     { "[q",         ":silent cprev<cr>",              desc = "quickfix prev" },
     { "]b",         "<cmd>bnext<cr>",                 desc = "buffer next" },
     { "]q",         ":silent cnext<cr>",              desc = "quickfix next" },
-    { "<c-c><c-c>", "<Plug>SlimeParagraphSend<Esc> ]" },
+    { "<c-c><c-c>", "<Plug>SlimeParagraphSend']j", remap = true },
     -- Resize window using <shift> arrow keys
     { "<S-Up>",     "<cmd>resize +2<CR>" },
     { "<S-Down>",   "<cmd>resize -2<CR>" },
