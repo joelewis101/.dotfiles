@@ -16,6 +16,7 @@ unset markers
 # attachments
 
 set mailcap_path = "~/.config/neomutt/mailcap"
+set forward_attachments = yes
 
 
 # Tells Mutt to automatically view files with these mime types
