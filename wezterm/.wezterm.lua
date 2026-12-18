@@ -11,5 +11,7 @@ config.color_scheme = 'catppuccin-macchiato'
 config.send_composed_key_when_left_alt_is_pressed = true
 config.audible_bell= "Disabled"
 
+config.font_size = 14
+
 -- and finally, return the configuration to wezterm
 return config
