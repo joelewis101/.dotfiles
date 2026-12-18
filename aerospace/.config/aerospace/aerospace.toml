@@ -257,3 +257,9 @@ alt-shift-l = ['join-with right', 'mode main']
 #   run = 'layout tiling'
 
 
+[[on-window-detected]]
+if.app-id="com.mitchellh.ghostty"
+run= [
+  "layout tiling",
+]
+
